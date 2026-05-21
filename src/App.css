@@ -370,16 +370,69 @@
 }
 
 /* Debug flag panel */
-.flag-pill {
+.flag-debug {
   position: fixed;
   bottom: 1.25rem;
   left: 1.25rem;
   z-index: 49;
+  font-family: ui-monospace, "SF Mono", monospace;
+}
+.flag-pill {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 999px;
   padding: 0.55rem 0.95rem;
   font-size: 0.8rem;
   color: var(--text-dim);
-  font-family: ui-monospace, "SF Mono", monospace;
+  font-family: inherit;
+}
+.flag-debug-panel {
+  position: absolute;
+  bottom: 44px;
+  left: 0;
+  width: 360px;
+  max-height: 70vh;
+  overflow: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+  box-shadow: 0 30px 80px -30px rgba(0,0,0,0.7);
+  font-size: 0.78rem;
+}
+.flag-debug-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.flag-debug-row {
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--border);
+}
+.flag-debug-row:first-of-type { border-top: none; }
+.flag-debug-row > div:first-child { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+.flag-debug-row strong { font-weight: 600; }
+.pill { font-size: 0.7rem; padding: 0.1rem 0.45rem; border-radius: 999px; background: var(--surface-2); }
+.pill.on { background: var(--accent); color: #04161a; }
+.pill.off { background: rgba(249,115,22,0.2); color: var(--accent-3); }
+.flag-debug-meta { color: var(--text-dim); margin-top: 0.2rem; font-size: 0.72rem; }
+.flag-debug-vars {
+  margin: 0.4rem 0 0;
+  padding: 0.45rem 0.55rem;
+  background: var(--surface-2);
+  border-radius: 6px;
+  font-size: 0.7rem;
+  max-height: 120px;
+  overflow: auto;
+}
+.flag-debug-hint {
+  margin-top: 0.75rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--border);
+  color: var(--text-dim);
+  font-size: 0.72rem;
+  line-height: 1.4;
 }

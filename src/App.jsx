@@ -15,6 +15,7 @@ import CtaStrip from './components/CtaStrip'
 import Footer from './components/Footer'
 import AiAssistant from './components/AiAssistant'
 import ThemeBoot from './components/ThemeBoot'
+import FlagDebug from './components/FlagDebug'
 import './App.css'
 
 export default function App() {
@@ -45,6 +46,7 @@ export default function App() {
         </main>
         <Footer />
         <AiAssistant />
+        <FlagDebug />
       </div>
     </OptimizelyProvider>
   )
